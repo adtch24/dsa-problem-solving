@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1630-count-odd-numbers-in-an-interval-range](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1630-count-odd-numbers-in-an-interval-range) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1950-sign-of-the-product-of-an-array) |
 | [2383-add-two-integers](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2383-add-two-integers) |
+| [2491-smallest-even-multiple](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2491-smallest-even-multiple) |
 | [2556-convert-the-temperature](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2556-convert-the-temperature) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
 ## Bit Manipulation
@@ -261,4 +262,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0435-non-overlapping-intervals) |
+## Number Theory
+|  |
+| ------- |
+| [2491-smallest-even-multiple](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2491-smallest-even-multiple) |
 <!---LeetCode Topics End-->
