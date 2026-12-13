@@ -150,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2383-add-two-integers](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2383-add-two-integers) |
 | [2491-smallest-even-multiple](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2491-smallest-even-multiple) |
 | [2556-convert-the-temperature](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2556-convert-the-temperature) |
+| [2752-sum-multiples](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2752-sum-multiples) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
 ## Bit Manipulation
 |  |
