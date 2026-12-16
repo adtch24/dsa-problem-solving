@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0202-happy-number) |
 | [0263-ugly-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0263-ugly-number) |
 | [0268-missing-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0268-missing-number) |
+| [0292-nim-game](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0292-nim-game) |
 | [0367-valid-perfect-square](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0367-valid-perfect-square) |
 | [1014-k-closest-points-to-origin](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -292,4 +293,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0202-happy-number) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0292-nim-game) |
+## Game Theory
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0292-nim-game) |
 <!---LeetCode Topics End-->
