@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-minimum-operations-to-exceed-threshold-value-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3331-minimum-operations-to-exceed-threshold-value-i) |
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3332-minimum-operations-to-exceed-threshold-value-ii) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3606-minimum-element-after-replacement-with-digit-sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3606-minimum-element-after-replacement-with-digit-sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -161,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2608-count-the-digits-that-divide-a-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2608-count-the-digits-that-divide-a-number) |
 | [2752-sum-multiples](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2752-sum-multiples) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
+| [3606-minimum-element-after-replacement-with-digit-sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3606-minimum-element-after-replacement-with-digit-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
