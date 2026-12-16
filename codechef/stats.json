@@ -82,6 +82,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "ROYALTOUR - ROYALTOUR": {
+        "category": "star1",
+        "date": "2026-11-25T15:13:48.611Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "SQUASH - SQUASH": {
         "category": "star1",
         "date": "2026-11-18T14:54:03.397Z",
@@ -91,18 +100,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "ROYALTOUR - ROYALTOUR": {
+      "FIVESETS - FIVESETS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-11-25T15:13:48.611Z"
+        "date": "2026-12-16T14:37:28.535Z"
       }
     },
-    "solved": 11,
-    "star1": 11,
+    "solved": 12,
+    "star1": 12,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
