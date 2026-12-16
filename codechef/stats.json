@@ -10,6 +10,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "COMEBACKS - COMEBACKS": {
+        "category": "star1",
+        "date": "2026-12-16T14:44:13.567Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DBLDROP - DBLDROP": {
         "category": "star1",
         "date": "2026-11-25T14:42:49.629Z",
@@ -109,18 +118,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "COMEBACKS - COMEBACKS": {
+      "BADGEMAX - BADGEMAX": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-16T14:44:13.567Z"
+        "date": "2026-12-16T15:01:18.130Z"
       }
     },
-    "solved": 13,
-    "star1": 13,
+    "solved": 14,
+    "star1": 14,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
