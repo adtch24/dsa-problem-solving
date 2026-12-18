@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0435-non-overlapping-intervals) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0506-relative-ranks) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0496-next-greater-element-i) |
 | [1319-unique-number-of-occurrences](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1848-sum-of-unique-elements) |
