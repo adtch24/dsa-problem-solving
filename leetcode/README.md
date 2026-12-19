@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0506-relative-ranks) |
 | [0643-maximum-average-subarray-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0643-maximum-average-subarray-i) |
 | [0745-find-smallest-letter-greater-than-target](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0745-find-smallest-letter-greater-than-target) |
+| [0837-most-common-word](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0837-most-common-word) |
 | [1014-k-closest-points-to-origin](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1127-last-stone-weight](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1127-last-stone-weight) |
 | [1184-car-pooling](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1184-car-pooling) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0496-next-greater-element-i) |
+| [0837-most-common-word](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0837-most-common-word) |
 | [1319-unique-number-of-occurrences](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1319-unique-number-of-occurrences) |
 | [1848-sum-of-unique-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1848-sum-of-unique-elements) |
 | [2005-check-if-all-the-integers-in-a-range-are-covered](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2005-check-if-all-the-integers-in-a-range-are-covered) |
@@ -121,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0290-word-pattern) |
 | [0387-first-unique-character-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
+| [0837-most-common-word](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0837-most-common-word) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2137-final-value-of-variable-after-performing-operations) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
@@ -135,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
+| [0837-most-common-word](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0837-most-common-word) |
 | [1848-sum-of-unique-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1848-sum-of-unique-elements) |
 | [3242-count-elements-with-maximum-frequency](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3242-count-elements-with-maximum-frequency) |
 ## Prefix Sum
