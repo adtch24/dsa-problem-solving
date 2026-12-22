@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0567-permutation-in-string) |
 | [0837-most-common-word](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0837-most-common-word) |
+| [1430-find-the-k-beauty-of-a-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1430-find-the-k-beauty-of-a-number) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2137-final-value-of-variable-after-performing-operations) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1014-k-closest-points-to-origin](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1014-k-closest-points-to-origin) |
 | [1406-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1406-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1421-find-numbers-with-even-number-of-digits](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1421-find-numbers-with-even-number-of-digits) |
+| [1430-find-the-k-beauty-of-a-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1430-find-the-k-beauty-of-a-number) |
 | [1610-xor-operation-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1610-xor-operation-in-an-array) |
 | [1630-count-odd-numbers-in-an-interval-range](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1630-count-odd-numbers-in-an-interval-range) |
 | [1950-sign-of-the-product-of-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1950-sign-of-the-product-of-an-array) |
@@ -254,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0438-find-all-anagrams-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0643-maximum-average-subarray-i) |
+| [1430-find-the-k-beauty-of-a-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1430-find-the-k-beauty-of-a-number) |
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1538-maximum-points-you-can-obtain-from-cards](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1538-maximum-points-you-can-obtain-from-cards) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
