@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0015-3sum) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0053-maximum-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0056-merge-intervals) |
 | [0128-longest-consecutive-sequence](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0152-maximum-product-subarray) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0053-maximum-subarray) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0347-top-k-frequent-elements) |
 | [1014-k-closest-points-to-origin](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1014-k-closest-points-to-origin) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0435-non-overlapping-intervals](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0435-non-overlapping-intervals) |
 ## Number Theory
