@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0015-3sum) |
 | [0202-happy-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0202-happy-number) |
+| [0344-reverse-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0567-permutation-in-string) |
 ## Binary Search
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0205-isomorphic-strings](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0290-word-pattern) |
+| [0344-reverse-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0387-first-unique-character-in-a-string) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0438-find-all-anagrams-in-a-string) |
 | [0567-permutation-in-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0567-permutation-in-string) |
