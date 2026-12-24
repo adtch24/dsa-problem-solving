@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0189-rotate-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0347-top-k-frequent-elements) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0015-3sum) |
+| [0189-rotate-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0189-rotate-array) |
 | [0202-happy-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0202-happy-number) |
 | [0344-reverse-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0349-intersection-of-two-arrays) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0189-rotate-array) |
 | [0202-happy-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0202-happy-number) |
 | [0263-ugly-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0263-ugly-number) |
 | [0268-missing-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0268-missing-number) |
