@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0164-maximum-gap](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0164-maximum-gap) |
 | [0189-rotate-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0189-rotate-array) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0268-missing-number) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0015-3sum) |
 | [0056-merge-intervals](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0056-merge-intervals) |
+| [0164-maximum-gap](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0164-maximum-gap) |
 | [0215-kth-largest-element-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0268-missing-number) |
@@ -251,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0347-top-k-frequent-elements) |
 ## Matrix
 |  |
@@ -348,4 +351,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0164-maximum-gap) |
 <!---LeetCode Topics End-->
