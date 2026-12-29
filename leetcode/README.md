@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0435-non-overlapping-intervals](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0435-non-overlapping-intervals) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0448-find-all-numbers-disappeared-in-an-array) |
+| [0485-max-consecutive-ones](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0503-next-greater-element-ii) |
 | [0506-relative-ranks](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0506-relative-ranks) |
