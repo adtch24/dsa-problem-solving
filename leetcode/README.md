@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0567-permutation-in-string) |
 | [0837-most-common-word](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/0837-most-common-word) |
 | [1430-find-the-k-beauty-of-a-number](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1430-find-the-k-beauty-of-a-number) |
+| [1542-consecutive-characters](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1542-consecutive-characters) |
 | [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2137-final-value-of-variable-after-performing-operations) |
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
