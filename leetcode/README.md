@@ -147,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2219-maximum-number-of-words-found-in-sentences](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2219-maximum-number-of-words-found-in-sentences) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2243-check-if-all-as-appears-before-all-bs) |
 | [2536-determine-if-two-events-have-conflict](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2536-determine-if-two-events-have-conflict) |
+| [3426-minimum-number-of-chairs-in-a-waiting-room](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3426-minimum-number-of-chairs-in-a-waiting-room) |
 ## Queue
 |  |
 | ------- |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2137-final-value-of-variable-after-performing-operations](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2137-final-value-of-variable-after-performing-operations) |
 | [2692-take-gifts-from-the-richest-pile](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/2692-take-gifts-from-the-richest-pile) |
 | [3332-minimum-operations-to-exceed-threshold-value-ii](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3332-minimum-operations-to-exceed-threshold-value-ii) |
+| [3426-minimum-number-of-chairs-in-a-waiting-room](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3426-minimum-number-of-chairs-in-a-waiting-room) |
 | [3555-final-array-state-after-k-multiplication-operations-i](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/3555-final-array-state-after-k-multiplication-operations-i) |
 | [4058-compute-alternating-sum](https://github.com/adtch24/dsa-problem-solving/tree/master/LeetCode/4058-compute-alternating-sum) |
 ## Divide and Conquer
